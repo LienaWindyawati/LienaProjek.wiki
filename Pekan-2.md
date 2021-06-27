@@ -1,2 +1,2 @@
-## aktivitas yang di lakukan:
+## Aktivitas yang di lakukan:
 * membuat tampilan untuk halaman login
