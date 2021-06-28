@@ -1,3 +1,3 @@
-<li>Nama : Liena Windyawati<li/>
-<li>NIM: 1900016101<li/>
-<li>Kelas: B<li/>
+<br>Nama : Liena Windyawati<br/>
+<br>NIM: 1900016101<br/>
+<br>Kelas: B<br/>
